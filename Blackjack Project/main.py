@@ -1,7 +1,7 @@
 from art import logo
 import random
 cards = [11, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 10, 10]
-
+i=0
 
 def want_cards():
     want_another_card=input("Type 'y' to get another card ,type 'n' to pass: ").lower()
